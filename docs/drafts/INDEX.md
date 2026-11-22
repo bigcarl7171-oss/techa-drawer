@@ -8,6 +8,10 @@
 
 | 날짜 | 번호 | 슬러그 | 제목 | 상태 |
 |---|---|---|---|---|
+| 2026-11-22 | 번외 | parents-birthday-congratulation-messages | 부모님 생신 축하 문구 모음, 관계별 인사말과 축하드립니다 표준 예절 정리 | 발행+네이버 |
+| 2026-11-21 | 번외 | custom-flower-gift-basket-bouquet-guide | 꽃다발 주문제작과 꽃바구니, 실패 없이 고르는 3가지 기준과 체크리스트 | 발행+네이버 |
+| 2026-11-20 | 번외 | revive-wilted-roses-boiling-water-treatment | 시든 장미 생화 되살리는 물올림법, 뜨거운 물 30초 열탕 처리와 물속 자르기 | 발행+네이버 |
+| 2026-11-19 | 25 | fresh-flower-bouquet-overnight-storage | 생화 꽃다발 보관, 하루 전날 사서 싱싱하게 두는 법 (냉장고 안 돼요) | 발행+네이버 |
 | 2026-11-18 | 번외 | winter-blooming-flowers-meaning | 겨울에 피는 꽃 종류 5가지와 꽃말 모음, 눈 속에서 피는 비밀 | 발행+네이버 |
 | 2026-11-17 | 번외 | graduation-bouquet-flower-meaning | 졸업식 꽃다발 꽃말 정리, 하얀 목화솜의 정체까지 | 발행+네이버 |
 | 2026-11-16 | 번외 | poinsettia-christmas-flower | 크리스마스 꽃 포인세티아, 빨간 잎의 정체와 오래 보는 법 | 발행+네이버 |
