@@ -8,6 +8,7 @@
 
 | 날짜 | 번호 | 슬러그 | 제목 | 상태 |
 |---|---|---|---|---|
+| 2026-11-25 | 번외 | centerpiece-meaning-making-order | 센터피스 뜻부터 만드는 순서까지, 꽃공방 작업대에서 본 세 단계와 고르는 법 | 발행+네이버 |
 | 2026-11-22 | 번외 | parents-birthday-congratulation-messages | 부모님 생신 축하 문구 모음, 관계별 인사말과 축하드립니다 표준 예절 정리 | 발행+네이버 |
 | 2026-11-21 | 번외 | custom-flower-gift-basket-bouquet-guide | 꽃다발 주문제작과 꽃바구니, 실패 없이 고르는 3가지 기준과 체크리스트 | 발행+네이버 |
 | 2026-11-20 | 번외 | revive-wilted-roses-boiling-water-treatment | 시든 장미 생화 되살리는 물올림법, 뜨거운 물 30초 열탕 처리와 물속 자르기 | 발행+네이버 |
