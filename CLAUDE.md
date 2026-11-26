@@ -41,15 +41,16 @@ Claude가 사용자(작업자)와 나누는 대화는 **정중하고 명확한 �
 > ⚠️ **경로를 외우지 않는다.** PC마다 드라이브·폴더명이 다르다. 형제 저장소는
 > **특징 파일**로 찾는다 (`check-publish.sh` 의 `find_repo()` 와 같은 방식):
 > `topic-pool.md` 가 있는 폴더 = `techa-cardnews`, `script-guide.md` 가 있는 폴더 = `techa-shorts`.
-> 이 PC(2026-09-07 기준)에서는 셋 다 `C:\ClaudeCode\` 아래에 있다.
+> 드라이브·폴더는 PC마다 다르다. 아래 경로는 레포 기준 상대 경로다 — 위치는 techa-shorts `tools/techa_paths.py` 로 찾는다.
 
-| 찾는 것 | 실제 위치 (2026-09-07 이 PC 기준) |
+| 찾는 것 | 위치 (레포 기준) |
 |---|---|
-| **하루 콘텐츠 발행 순서 (최우선)** | `C:\ClaudeCode\techa-shorts\.claude\skills\techa-daily-content\SKILL.md` — 블로그·매거진·클립. 20개 주제 지침서 사본·진행표 포함 |
-| 카드뉴스·스레드 원고 | `C:\ClaudeCode\techa-shorts\.claude\skills\techa-content-studio\SKILL.md` |
-| **주제 후보 120개 + 이미 다룬 주제 이력** | `C:\ClaudeCode\techa-cardnews\topic-pool.md` — 게이트가 읽는 정본 |
+| **하루 콘텐츠 발행 순서 (최우선)** | techa-shorts `.claude/skills/techa-daily-content/SKILL.md` — 블로그·매거진·클립. 20개 주제 지침서 사본·진행표 포함 |
+| **문장 규칙 (모든 원고 공통 정본)** | techa-shorts `.claude/skills/techa-daily-content/references/writing-checklist.md` — 가르치는 어투 금지 · 조사·연결어 · 자리·쪽·남다 줄이기 · 높임 방향 (2026-11-27) |
+| 카드뉴스·스레드 원고 | techa-shorts `.claude/skills/techa-content-studio/SKILL.md` |
+| **주제 후보 120개 + 이미 다룬 주제 이력** | techa-cardnews `topic-pool.md` — 게이트가 읽는 정본 |
 | **지금 쓸 주제·우선순위** | 노션 `테차 원고함` (데이터소스 `8eeb105a-bd24-4c02-94f8-0ddbd35b69cd`) — SERP 근거 있는 것만 둔다. 2026-09-19에 "테차 원고 보드" 아티팩트를 은퇴시키고 여기로 옮겼다 |
-| 카드뉴스 카피 규칙 | `C:\ClaudeCode\techa-cardnews\card-copy-guide.md` |
+| 카드뉴스 카피 규칙 | techa-cardnews `card-copy-guide.md` |
 | **사이트의 정의·목적 순위** | `docs/techa-drawer-definition.md` — 2026-09-20 사장님 확정. 스마트스토어 판매 ① / 브랜드 인지 ② / B2B ③, **카페24는 정의에서 제외**. 판단이 갈리면 여기가 위다 |
 | 브랜드 톤·품질게이트·색상 | `techa-brand-rules.md` (이 저장소 = 원본) |
 | 채널별 분량·구조 규격 | `docs/channel-specs.md` (이 저장소 = 원본, 매거진·네이버·스레드 공통) |
@@ -94,5 +95,5 @@ Claude가 사용자(작업자)와 나누는 대화는 **정중하고 명확한 �
 **매거진·네이버 블로그**는 `techa-daily-content` 가 유일한 경로다. **카드뉴스·쇼츠·스레드**만
 따로 쓸 때는 `techa-content-studio` 가 원본 절차다.
 
-⚠️ 규칙이 서로 어긋나면 순서는 **`techa-daily-content`**, 원고 규칙은 **`techa-content-studio`** 쪽이 최신이다. 이 저장소의
+⚠️ 규칙이 서로 어긋나면 순서는 **`techa-daily-content`**, 문장 규칙은 **`writing-checklist.md`**, 블로그 쓰는 법은 **`docs/routine-draft.md`** 가 이긴다(2026-11-27 정리). 이 저장소의
 `blog-seo-guide.md`가 더 오래된 방침을 담고 있던 전례가 있다(네이버 링크백 건).

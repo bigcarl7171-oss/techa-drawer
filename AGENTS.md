@@ -12,6 +12,14 @@ These instructions apply to the entire repository.
 - Never hard-code a drive letter in code or config; resolve the USB root at run time and stop (ask the user to plug in the USB) if it is not found.
 - On exFAT, if git reports "dubious ownership", run `git config --global --add safe.directory '<path>'` once.
 
+## TECHA content drafts — read the canon first (2026-11-27)
+
+Before writing any TECHA blog, magazine, script, subtitle or upload copy (any agent: Claude, Codex, Antigravity), read in this order and follow it; do not rely on memory or summaries:
+1. techa-shorts `.claude/skills/techa-daily-content/SKILL.md` — daily order, stop points, report format.
+2. techa-shorts `.claude/skills/techa-daily-content/references/writing-checklist.md` — **the single canon for sentence rules** (no lecturing tone, plain wording, keep Korean particles and connectives, cut overused 자리·쪽·남다). Read before writing; check every sentence after.
+3. For blog/magazine: `docs/routine-draft.md` S0·S3·S4 and `techa-brand-rules.md` §1·§2 in this repo.
+New rules from the owner go into one canon file only; other files just point to it.
+
 ## Production safety
 
 - `main` is the production deployment branch for `techa.kr`; never commit or push to it directly.
