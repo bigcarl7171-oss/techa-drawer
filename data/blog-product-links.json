@@ -482,5 +482,9 @@
   "pet-diffuser-candle-scent": [
     "rose-hydrangea-bouquet",
     "hydrangea-bouquet"
+  ],
+  "parents-year-end-money-gift-event": [
+    "money-cake",
+    "rose-money-bouquet"
   ]
 }
