@@ -491,5 +491,10 @@
     "topiary-moodlamp",
     "centerpiece",
     "flower-postcard"
+  ],
+  "bouquet-price-inside-one-bouquet": [
+    "superior-rose",
+    "rose-hydrangea-bouquet",
+    "hydrangea-bouquet"
   ]
 }
