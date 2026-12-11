@@ -8,6 +8,7 @@
 
 | 날짜 | 번호 | 슬러그 | 제목 | 상태 |
 |---|---|---|---|---|
+| 2026-12-11 | 번외 | year-end-group-gift-employees | 회사 연말 선물 추천, 1만원대부터 단체 선물 고르는 법 | 발행+네이버 |
 | 2026-12-10 | 번외 | christmas-couple-gift-exchange-budget | 크리스마스 커플 선물 추천, 2만원대부터 10만원 이하까지 | 발행+네이버 |
 | 2026-12-09 | 번외 | graduation-bouquet-online-order-worries | 졸업식 꽃다발 예약 시기, 택배로 일주일 먼저 받아도 괜찮을까 | 발행+네이버 |
 | 2026-12-08 | 번외 | christmas-bouquet-flower-names | 크리스마스 꽃 이름, 알고 맞이하면 더 재밌어지는 다섯 가지 이야기 | 발행+네이버 |
