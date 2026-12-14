@@ -48,7 +48,7 @@ Claude가 사용자(작업자)와 나누는 대화는 **정중하고 명확한 �
 | **하루 콘텐츠 발행 순서 (최우선)** | techa-shorts `.claude/skills/techa-daily-content/SKILL.md` — 블로그·매거진·클립. 20개 주제 지침서 사본·진행표 포함 |
 | **문장 규칙 (모든 원고 공통 정본)** | techa-shorts `.claude/skills/techa-daily-content/references/writing-checklist.md` — 가르치는 어투 금지 · 조사·연결어 · 자리·쪽·남다 줄이기 · 높임 방향 (2026-11-27) |
 | 카드뉴스·스레드 원고 | techa-shorts `.claude/skills/techa-content-studio/SKILL.md` |
-| **주제 후보 120개 + 이미 다룬 주제 이력** | techa-cardnews `topic-pool.md` — 게이트가 읽는 정본 |
+| **주제 후보(번호 A~L · 확장 M) + 이미 다룬 주제 이력** | techa-cardnews `topic-pool.md` — 게이트가 읽는 정본. 고르는 기준은 techa-shorts `weekly-plan.md` §0 |
 | **지금 쓸 주제·우선순위** | 노션 `테차 원고함` (데이터소스 `8eeb105a-bd24-4c02-94f8-0ddbd35b69cd`) — SERP 근거 있는 것만 둔다. 2026-09-19에 "테차 원고 보드" 아티팩트를 은퇴시키고 여기로 옮겼다 |
 | 카드뉴스 카피 규칙 | techa-cardnews `card-copy-guide.md` |
 | **사이트의 정의·목적 순위** | `docs/techa-drawer-definition.md` — 2026-09-20 사장님 확정. 스마트스토어 판매 ① / 브랜드 인지 ② / B2B ③, **카페24는 정의에서 제외**. 판단이 갈리면 여기가 위다 |

@@ -16,11 +16,11 @@
 "내일 올릴 블로그 주제 정해서 사진 넣고 폴더 만들어 줘"처럼 **주제 선정까지 맡기면** 아래 순서로
 한 번에 끝내고 폴더 경로를 알려 준다. 주제를 사람이 정했으면 S1부터 한다.
 
-0. **요일 칸부터 본다 (2026-10-23).** 주 7편 요일 시리즈와 고르는 순서는 techa-shorts `techa-daily-content/references/weekly-plan.md` §2·§4 가 정본이다. 아래 후보는 그 칸 성격(정보·재미·테차 알리기 등)에 맞는 것으로 고른다.
-1. 후보는 `techa-cardnews/topic-pool.md` 에서만 고른다. "이미 다룬 주제" 표와 겹치지 않는지,
-   뼈대(글 형식)는 S4 🧱 의 `blog-formats.md` 이력 표로 직전 3편과 겹치지 않게 고른다.
+0. **무엇을 고를지는 techa-shorts `techa-daily-content/references/weekly-plan.md` §0(확장 우선 — 반응 큰 소재, 잘된 편 변주, 평가표, 2026-12-14)과 §4(순서)가 정본이다.** 요일 칸은 같은 문서 §2.
+1. 후보는 `techa-cardnews/topic-pool.md`(확장 후보 M·번호 후보 A~L)와 §0 의 다른 출처(변주·시즌·댓글 질문)에서 온다. 목록 밖 소재를 고르면 topic-pool 에 한 줄 추가한다.
+   "이미 다룬 주제" 표와 같은 질문이 아닌지, 뼈대(글 형식)는 S4 🧱 의 `blog-formats.md` 이력 표로 직전 3편과 겹치지 않는지 본다.
 2. ⚠️ **키워드는 항상 검색으로 정한다 — 주제 선정 단계부터.** 후보 2~4개를 네이버·구글 자동완성으로
-   먼저 확인하고, 파생어가 많고(꽃말·문구·추천 등) S1 판정상 🟢 구매 직전인 것을 고른다.
+   먼저 확인하고, 파생어가 많고(꽃말·문구·추천 등) 반응 근거가 큰 것을 고른다(구매 직전 여부는 필수 아님 — `weekly-plan.md` §0).
    호출 방법과 제목 규칙은 `techa-content-studio/references/stage3-blog.md` 제목 절. 확인 날짜와
    자동완성 순서를 `blog.md` frontmatter `keyword:` 에 남긴다. 감으로 고르지 않는다.
 3. 뼈대에 쓸 사실은 출처를 확인해 `sources:` 에 적는다 (S4 "정보와 재미" 규칙).
@@ -85,7 +85,7 @@ SERP 근거가 있는 주제로 쓴 글은 사실상 `graduation-gift-by-recipie
   (전례: `summer-flower-gift-check` ↔ `summer-fresh-flower-care` — 상호 내부링크로 수습)
 - 사람이 **같은 주제를 일부러 다시 쓰자고 하면**(옛 글이 하위에 묻힌 경우 등) 막지 않는다. 네이버 공식에 주제 반복 금지
   조항은 없다. 보강할지 새로 쓸지, 새로 쓸 때 지킬 것(주력 키워드·문장·사진 전부 새로)은
-  `techa-content-studio/references/stage3-blog.md` 「같은 주제를 다시 쓸까, 있는 글을 고칠까」(2026-10-15)가 정본이다.
+  techa-shorts `techa-daily-content/references/weekly-plan.md` §0 3번(2026-12-14, 잘된 소재 틀어서 다시)이 정본이다.
 
 ## S3 — 작업 폴더 (원고·영상 단일 통합)
 
